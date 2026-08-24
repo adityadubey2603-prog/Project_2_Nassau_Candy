@@ -1,5 +1,7 @@
 # 🍫 Nassau Candy Profitability Analysis
+## 🌐 Live Dashboard
 
+👉 **[Open the Live Streamlit Dashboard](https://nrezfqcsdfwpqwaxs3dhq.streamlit.app/)**
 An end-to-end data analytics project analyzing product profitability, revenue contribution, gross margins, portfolio performance, and business risk for Nassau Candy.
 
 The project transforms raw sales data into actionable business insights and presents the results through an interactive Streamlit dashboard.
